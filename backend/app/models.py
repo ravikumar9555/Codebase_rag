@@ -5,7 +5,8 @@ from sqlalchemy.orm import Mapped, mapped_column, relationship
 from pgvector.sqlalchemy import Vector
 from .database import Base
 
-def make_id(): return str(uuid.uuid4())
+def make_id():
+    return str(uuid.uuid4())
 
 class Repository(Base):
     __tablename__ = "repositories"

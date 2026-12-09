@@ -12,7 +12,8 @@ from .repo_ingest import safe_clone, iter_source_files, chunk_text
 from .rag import index_chunks, retrieve, generate_answer, delete_repository_chunks
 
 app = FastAPI(title="CodeBase AI API", description="Repository-specific RAG assistant using Ollama Qwen3:4B", version="1.0.0")
-app.add_middleware(CORSMiddleware, allow_origins=[origin.strip() for origin in settings.cors_origins.split(",") if origin.strip()], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware,
+                    allow_origins=[origin.strip() for origin in settings.cors_origins.split(",") if origin.strip()], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
 
 @app.on_event("startup")
 def startup():

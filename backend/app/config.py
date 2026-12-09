@@ -12,6 +12,9 @@ class Settings(BaseSettings):
     chunk_overlap: int = 12
     top_k: int = 8
     cors_origins: str = "http://localhost:5173"
-    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        extra="ignore")
 
 settings = Settings()

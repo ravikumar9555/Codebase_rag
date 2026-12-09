@@ -1,4 +1,5 @@
 node_modules/
+.ravi/
 .venv/
 __pycache__/
 *.pyc
